@@ -21,7 +21,7 @@ export default function Contact() {
           <article className="rounded-xl p-6 bg-white/0 font-dubai-regular text-[#4a4a4a] text-[18px] sm:text-lg leading-relaxed">
             <div className="flex flex-col items-center text-center gap-4 [&>p]:text-right">
               <img
-                src="https://avatars.hsoubcdn.com/b991b58ffab7853d5b9058e3a244a1f1?s=256"
+                src="https://media.licdn.com/dms/image/v2/D4D03AQHDqUzIfM1Rpg/profile-displayphoto-shrink_400_400/B4DZTGRvJ_GcAo-/0/1738493327504?e=1798070400&v=beta&t=4vlYfa-Y8qwFbgF3MtZr60cTe1rWxA3g2kArnAs8z-Y"
                 alt="عبدالهادي"
                 className="w-36 h-36 sm:w-44 sm:h-44 rounded-full object-cover"
               />
